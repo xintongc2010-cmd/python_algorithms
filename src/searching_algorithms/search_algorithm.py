@@ -51,6 +51,29 @@ class linear_search(searching_algorithms):
     """
 
 
+class recursive_linear_search(searching_algorithms):
+    def __init__(self, list_to_search: list[int], target_number: int):
+        super().__init__(list_to_search, target_number)
+
+    """
+    Search for a target value using the recursive linear search algorithm.
+    """
+
+    def searching(self, index: int = 0):
+
+        if index == 0:
+            self.target_index = -1
+
+        if index >= len(self.list_to_search):
+            return -1
+
+        if self.list_to_search[index] == self.target_number:
+            self.target_index = index
+            return index
+
+        return self.searching(index+1)
+
+
 class binary_search(searching_algorithms):
     def __init__(self, list_to_search: list[int], target_number: int):
         super().__init__(list_to_search, target_number)
@@ -195,6 +218,12 @@ def main():
     my_recursive_binary_search.searching()
     print(
         f"[Recursive Binary Search] The target number is at index: {my_recursive_binary_search.target_index}")
+
+    my_recursive_linear_search = recursive_linear_search(
+        list_to_search=[1, 2, 4, 6, 8, 10], target_number=4)
+    my_recursive_linear_search.searching()
+    print(
+        f"[Recursive Linear Search] The target number is at index: {my_recursive_linear_search.target_index}")
 
     """
     Demonstrate the linear, binary, and jump search algorithms.
