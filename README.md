@@ -10,11 +10,11 @@ This project contains Python implementations of different algorithms that I am l
 Sorting algorithms are used to arrange elements in a list into a particular order.
 
 | Algorithm | File |
-| --- | --- |
-| Bubble Sort | `src/sorting_algorithms/bubble_sort.py` |
-| Selection Sort | `src/sorting_algorithms/selection_sort.py` |
-| Insertion Sort | `src/sorting_algorithms/insertion_sort.py` |
-| Cocktail Shaker Sort | `src/sorting_algorithms/cocktail_sort.py` |
+|---|---|
+| Bubble Sort | [`src/sorting_algorithms/bubble_sort.py`](src/sorting_algorithms/bubble_sort.py) |
+| Selection Sort | [`src/sorting_algorithms/selection_sort.py`](src/sorting_algorithms/selection_sort.py) |
+| Insertion Sort | [`src/sorting_algorithms/insertion_sort.py`](src/sorting_algorithms/insertion_sort.py) |
+| Cocktail Shaker Sort | [`src/sorting_algorithms/cocktail_sort.py`](src/sorting_algorithms/cocktail_sort.py) |
 
 
 ## Searching Algorithms
