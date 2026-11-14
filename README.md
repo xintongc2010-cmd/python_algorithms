@@ -33,6 +33,10 @@ This project includes both iterative and recursive implementations of different 
 
 ## Object-Oriented Programming (OOP)
 
+This section contains my practice with object-oriented programming in Python, focusing on understanding classes, objects, methods, and inheritance.
+
+**Link:** [`src/introduction_to_OOP/`](src/introduction_to_OOP/)
+
 ## Questions and Feedback
 
 If you have any questions, suggestions, or find any issues with the code, please open an issue in this repository.
