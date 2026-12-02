@@ -1,24 +1,34 @@
 def my_swap(list_to_swap: list[int], index_to_swap_from: int, index_to_swap_with: int):
+    """
+    Swap two elements in a list.
+
+    Args:
+        list_to_swap (list[int]): The list containing the elements to swap.
+        index_to_swap_from (int): The index of the first element.
+        index_to_swap_with (int): The index of the second element.
+
+    Returns:
+        list[int]: The list with the two elements swapped.
+    """
     new_value = list_to_swap[index_to_swap_from]
     list_to_swap[index_to_swap_from] = list_to_swap[index_to_swap_with]
     list_to_swap[index_to_swap_with] = new_value
     return list_to_swap
 
 
-"""
-Swap two elements in a list.
-
-Args:
-    list_to_swap: The list containing the elements to swap.
-    index_to_swap_from: The index of the first element.
-    index_to_swap_with: The index of the second element.
-
-Returns:
-    The list with the two elements swapped.
-"""
-
-
 def insertion_sort(list_to_sort: list[int]):
+    """
+    Sort a list of integers into ascending order using insertion sort.
+
+    The function moves through the list from left to right and repeatedly
+    swaps each element backwards until it is in the correct position.
+
+    Args:
+        list_to_sort (list[int]): The list of integers to sort.
+
+    Returns:
+        list[int]: The sorted list.
+    """
     list_length = len(list_to_sort)
 
     for index in range(1, list_length):
@@ -32,20 +42,6 @@ def insertion_sort(list_to_sort: list[int]):
     return list_to_sort
 
 
-"""
-Sort a list of integers into ascending order using insertion sort.
-
-The function moves through the list from left to right and repeatedly
-swaps each element backwards until it is in the correct position.
-
-Args:
-    list_to_sort: The list of integers to sort.
-
-Returns:
-    The sorted list.
-"""
-
-
 def main():
     my_list = [10, 5, 30, 15, 25, 20]
     print("unsorted list:", my_list)
@@ -54,11 +50,3 @@ def main():
 
 
 main()
-
-
-"""
-Run the program and demonstrate the insertion sort algorithm.
-
-Creates an example list, sorts it using the bubble sort function,
-and displays the results.
-"""
